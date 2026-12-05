@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oapparmor"
+version = "1.0.0"
+description = "OAppArmor: offline, read-only AppArmor profile auditor (modes, files, exec, caps, network, mount, IPC, coverage). Part of the OwlSec Toolkit."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OAppArmor = "oapparmor.cli:main"
+
+[tool.setuptools]
+packages = ["oapparmor"]
