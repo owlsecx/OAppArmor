@@ -7,7 +7,7 @@
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
 #   Version : 1.0  — Professional Edition
-#   License : MIT
+#   License : GPL-3.0
 #   Python  : 3.8+
 #
 #   Changelog v1.0
@@ -34,10 +34,10 @@
 #   [NEW]  Read-only by design — never modifies policy
 # ============================================================
 #
-#   MIT License — Copyright (c) 2026 khaled.s.haddad (owlsec.org)
-#   Permission is granted, free of charge, to use, copy, modify,
-#   merge, publish and distribute this software, provided the
-#   copyright notice is kept. Provided "AS IS", without warranty.
+#   Copyright (c) 2026 khaled.s.haddad (owlsec.org)
+#   Licensed under the GNU General Public License v3.0.
+#   See the LICENSE file for the full text. Provided "AS IS",
+#   without warranty.
 # ============================================================
 
 from __future__ import annotations
